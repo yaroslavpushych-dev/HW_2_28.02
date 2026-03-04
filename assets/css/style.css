@@ -1,0 +1,109 @@
+html {
+    scrollbar-width: thin;
+    scrollbar-color: white transparent;
+}
+
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    margin: 20px;
+    height: calc(100vh - 40px);
+    background-color: rgb(223, 223, 223);
+}
+
+section {
+    display: flex;
+    flex-direction: column;
+    background-color: white;
+    gap: 10px;
+    width: 900px;
+    height: 100%;
+    padding: 30px;
+    overflow: auto;
+    scrollbar-width: thin;
+    scrollbar-color: rgb(223, 223, 223) transparent;
+}
+
+section>h1 {
+    color: #0F225C;
+}
+
+section>p:first-of-type {
+    font-size: 18px;
+    color: rgb(87, 87, 87);
+}
+
+.horizontal {
+    display: flex;
+}
+
+.horizontal>span {
+    width: 300px;
+    margin-bottom: 15px;
+}
+
+address {
+    font-style: normal;
+    margin-bottom: 20px;
+}
+
+address a {
+    color: rgb(87, 87, 87);
+    text-decoration: none;
+}
+
+section>table tr th {
+    width: 160px;
+    text-align: start;
+    align-content: start;
+    font-weight: normal;
+    padding-top: 4px;
+    font-weight: bold;
+    color: rgb(71, 71, 71);
+}
+
+caption {
+    text-align: start;
+    font-weight: bold;
+    font-size: 20px;
+    color: rgb(51, 51, 51);
+    padding: 10px 0px;
+}
+
+section>table {
+    border-top: 1px solid rgb(87, 87, 87);
+    padding-top: 10px;
+}
+
+table table td {
+    padding-bottom: 9px;
+}
+
+table table tr:nth-child(1) td {
+    font-weight: bold;
+    font-size: 20px;
+    color: rgb(51, 51, 51);
+}
+
+.boldText {
+    font-weight: bold;
+}
+
+ul {
+    padding-left: 18px;
+}
+
+li {
+    padding-bottom: 10px;
+}
+
+.italicText {
+    font-style: italic;
+}
